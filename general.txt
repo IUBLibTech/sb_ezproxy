@@ -45,6 +45,7 @@ DJ clinicalcontext.lww.com
 DJ myprofile.wolterskluwer.com
 
 # Cochrane Library moved to common stanza: cochranelibrary.txt
+# Company of Biologists moved to common stanza: company-biologists.txt
 # Cookie Law moved to common stanza: cookielaw.txt
 # De Gruyter moved to common stanza: degruyter.txt
 # Digital Theatre Plus moved to common stanza: digital-theatre-plus.txt
