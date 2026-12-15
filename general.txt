@@ -330,29 +330,8 @@ DJ symptommedia.com
 # University of Chicago Press Journals moved to common stanza: university-chicago-press-journals.txt
 # Value Line moved to common stanza: value-line.txt
 
-# Updated per ralight 2026-02-18
-# BE SURE TO CUSTOMIZE SPU WHEN UPDATAING STANZA
-# HTTPheader localized
-MimeFilter application/json .* javascript
-Option DomainCookieOnly
-HTTPHeader -request -process x-cobalt-*
-HTTPHeader -request -process X-Requested-With
-HTTPMethod DELETE
-HTTPMethod PUT
-HTTPMethod PATCH
-Title WestlawNext Campus Research (updated 20200731)
-URL https://1.next.westlaw.com/Search/Home.html?rs=IWLN1.0&vr=3.0&sp=000503096-2100&forcecdn=false&bhskip=1
-DJ westlaw.com
-Option Cookie
-NeverProxy c1.next.westlaw.com:443
-NeverProxy ca.next.westlaw.com:443
-NeverProxy i1.next.westlaw.com:443
-NeverProxy ia.next.westlaw.com:443
-NeverProxy j1.next.westlaw.com:443
-NeverProxy ja.next.westlaw.com:443
-NeverProxy a.next.westlaw.com:443
-
-# Added per ralight 2026-02-23
+# Added per ralight 2026-12-15
+# Placed above WestLawNext Campus Research stanza per OCLC on 2026-12-15
 Option DomainCookieOnly
 Title Westlaw (updated 20211026)
 URL http://www.westlaw.com
@@ -391,6 +370,28 @@ DJ westlaw.es
 DJ westlaw.ie
 DJ westlawchile.cl
 Option Cookie
+
+# Updated per ralight 2026-02-18
+# BE SURE TO CUSTOMIZE SPU WHEN UPDATAING STANZA
+# HTTPheader localized
+MimeFilter application/json .* javascript
+Option DomainCookieOnly
+HTTPHeader -request -process x-cobalt-*
+HTTPHeader -request -process X-Requested-With
+HTTPMethod DELETE
+HTTPMethod PUT
+HTTPMethod PATCH
+Title WestlawNext Campus Research (updated 20200731)
+URL https://1.next.westlaw.com/Search/Home.html?rs=IWLN1.0&vr=3.0&sp=000503096-2100&forcecdn=false&bhskip=1
+DJ westlaw.com
+Option Cookie
+NeverProxy c1.next.westlaw.com:443
+NeverProxy ca.next.westlaw.com:443
+NeverProxy i1.next.westlaw.com:443
+NeverProxy ia.next.westlaw.com:443
+NeverProxy j1.next.westlaw.com:443
+NeverProxy ja.next.westlaw.com:443
+NeverProxy a.next.westlaw.com:443
 
 # Wiley Digital Archives moved to common stanza: wiley-digital-archive.txt
 # Wiley Online Library moved to common stanza: wiley_online.txt
