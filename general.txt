@@ -331,7 +331,7 @@ DJ symptommedia.com
 # Value Line moved to common stanza: value-line.txt
 
 # Added per ralight 2026-12-15
-# Placed above WestLawNext Campus Research stanza per OCLC on 2026-12-15
+# Must be placed above WestLawNext Campus Research stanza per OCLC support on 2026-12-15 to resolve access problems.
 Option DomainCookieOnly
 Title Westlaw (updated 20211026)
 URL http://www.westlaw.com
